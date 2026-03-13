@@ -1,0 +1,51 @@
+{
+  "namespaces": [],
+  "tables": [
+    {
+      "name": "basic",
+      "columns": {
+        "id": {
+          "name": "id",
+          "type": "INTEGER",
+          "unsigned": false,
+          "autoincrement": true,
+          "primary": true,
+          "nullable": false,
+          "unique": false,
+          "length": null,
+          "precision": null,
+          "scale": null,
+          "default": null,
+          "comment": null,
+          "enumItems": [],
+          "mappedType": "integer"
+        }
+      },
+      "indexes": [
+        {
+          "columnNames": [
+            "id"
+          ],
+          "keyName": "primary",
+          "constraint": true,
+          "unique": true,
+          "primary": true
+        }
+      ],
+      "checks": [],
+      "foreignKeys": {},
+      "nativeEnums": {}
+    }
+  ],
+  "views": [
+    {
+      "name": "broken_view",
+      "definition": "SELECT "
+    },
+    {
+      "name": "working_view",
+      "definition": "SELECT id FROM basic"
+    }
+  ],
+  "nativeEnums": {}
+}
