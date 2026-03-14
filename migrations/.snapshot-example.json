@@ -1,20 +1,24 @@
 {
-  "namespaces": [],
+  "name": "public",
+  "namespaces": [
+    "public"
+  ],
   "tables": [
     {
       "name": "basic",
+      "schema": "public",
       "columns": {
         "id": {
           "name": "id",
-          "type": "INTEGER",
-          "unsigned": false,
+          "type": "int4",
+          "unsigned": true,
           "autoincrement": true,
           "primary": true,
           "nullable": false,
           "unique": false,
           "length": null,
-          "precision": null,
-          "scale": null,
+          "precision": 32,
+          "scale": 0,
           "default": null,
           "comment": null,
           "enumItems": [],
@@ -26,25 +30,29 @@
           "columnNames": [
             "id"
           ],
-          "keyName": "primary",
-          "constraint": true,
+          "composite": false,
+          "constraint": false,
+          "keyName": "basic_pkey",
           "unique": true,
           "primary": true
         }
       ],
       "checks": [],
       "foreignKeys": {},
-      "nativeEnums": {}
+      "nativeEnums": {},
+      "comment": null
     }
   ],
   "views": [
     {
       "name": "broken_view",
-      "definition": "SELECT "
+      "schema": "public",
+      "definition": "SELECT id\n   FROM basic"
     },
     {
       "name": "working_view",
-      "definition": "SELECT id FROM basic"
+      "schema": "public",
+      "definition": "SELECT id\n   FROM basic"
     }
   ],
   "nativeEnums": {}
